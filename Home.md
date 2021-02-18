@@ -13,3 +13,5 @@ WinY=0;
 WindowWidth=1080;
 WindowHeight=768;
 </code>
+
+"WindowedMode": 0=Deactivated/Full Screen, 1=Windowed[Custom size], 2=Windowed[Maximized], 3=Borderless Windowed
