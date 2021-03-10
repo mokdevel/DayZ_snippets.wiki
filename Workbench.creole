@@ -1,0 +1,23 @@
+* Client
+
+{{{start <DayZ_dir>\DayZDiag_x64.exe -mod=P:\@CF;P:\FirstServerModPacked; -filepatching}}}
+
+* Server
+{{{
+mklink /J <DayZ_dir>\DayZ\FirstServerMod P:\FirstServerMod
+set serverConfig=P:\FirstServerMod\serverDZ.cfg
+start <DayZ_dir>\DayZDiag_x64.exe -server -config=%serverConfig% -profiles=P:\profiles -dologs -adminlog -netlog -freezecheck -filePatching -mission=P:\Missions\dayzOffline.chernarusplus -mod=P:\@CF; -servermod=P:\FirstServerModPacked;
+}}}
+NOTE: Defining the mission under //class Missions// in serverDZ.cfg seems not to work!
+
+Important serverDZ.cfg details:
+{{{
+allowFilePatching = 1;
+BattlEye = 0; 		// turn off BE since diag exe does not run with it
+verifySignatures = 0;   // Verifies .pbos against .bisign files. (only 2 is supported) . Use 0 if testing mods which aren't properly signed 
+}}}
+
+* Workbench
+{{{
+start <DayZ_dir>\workbenchApp.exe -mod=P:\FirstServerModPacked;P:\@CF;
+}}}
