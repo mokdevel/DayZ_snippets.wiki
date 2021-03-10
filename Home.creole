@@ -1,7 +1,8 @@
 Welcome to the DayZ_snippets wiki!
 
-* Windowed Mode
-** "WindowedMode": 0=Deactivated/Full Screen, 1=Windowed[Custom size], 2=Windowed[Maximized], 3=Borderless Windowed
+** Windowed Mode **
+
+"WindowedMode": 0=Deactivated/Full Screen, 1=Windowed[Custom size], 2=Windowed[Maximized], 3=Borderless Windowed
 {{{
 Windowed=1;
 WindowedMode=1;
