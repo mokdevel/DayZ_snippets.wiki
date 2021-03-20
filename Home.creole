@@ -17,6 +17,7 @@ WindowHeight=768;
 }}}
 
 ** Pieces of code **
+
 Make a gesture:
 {{{
 unit.AddCommandModifier_Action(DayZPlayerConstants.CMD_GESTUREFB_THUMBDOWN, EmoteCB);
