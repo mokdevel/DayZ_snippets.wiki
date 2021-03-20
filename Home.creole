@@ -15,3 +15,10 @@ WinY=0;
 WindowWidth=1080;
 WindowHeight=768;
 }}}
+
+** Pieces of code **
+Make a gesture:
+{{{
+unit.AddCommandModifier_Action(DayZPlayerConstants.CMD_GESTUREFB_THUMBDOWN, EmoteCB);
+unit.AddCommandModifier_Action(DayZPlayerConstants.CMD_GESTUREMOD_GREETING, EmoteCB);
+}}}
