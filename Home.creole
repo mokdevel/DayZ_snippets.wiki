@@ -23,3 +23,13 @@ Make a gesture:
 unit.AddCommandModifier_Action(DayZPlayerConstants.CMD_GESTUREFB_THUMBDOWN, EmoteCB);
 unit.AddCommandModifier_Action(DayZPlayerConstants.CMD_GESTUREMOD_GREETING, EmoteCB);
 }}}
+
+Draw a line on client side:
+{{{
+Shape m_Shape;
+int color = 0xFF003300;
+vector pts[2];		
+pts[0] = pos;
+pts[1] = "50 50 50";
+m_Shape = Shape.CreateLines(color, ShapeFlags.NOZBUFFER, pts, 2);
+}}}
