@@ -1,8 +1,8 @@
-Installation
+**Installation**
+* Install DayZ. Start it once to finalize the full installation.
 * Install DayZ Tools from Steam
 
-First run
-* Make sure DayZ, the game, is installed. First run to the menu is needed.
+**First run**
 * Play DayZ Tools
 * Setup your P: drive. A good guide is [[here|https://medium.com/@jkamienski/beginners-guide-to-dayz-mods-development-de3055a10d31]] . In short:
 ** Select the directory for files. (DayZ Tools -> Settings). Unselect Default and select 'Path to the Project Drive'.
