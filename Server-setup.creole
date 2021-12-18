@@ -12,4 +12,4 @@ This is for development purposes. Once installed, start the server once and foll
 
 Q: BattlEye initialization failed when trying to start server
 
-A: Copy beserver_x64.dll from \server\battleye to \server\profiles\BattlEye
+A: Copy beserver_x64.dll from {{{\server\battleye}}} to {{{\server\profiles\BattlEye}}}.
