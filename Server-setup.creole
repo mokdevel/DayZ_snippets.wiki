@@ -6,7 +6,7 @@ Follow the guide [[here|https://write.corbpie.com/installing-and-setting-up-a-da
 
 * [[Community Online Tools|https://steamcommunity.com/sharedfiles/filedetails/?id=1564026768]]
 
-This is for development purposes. Once installed, start the server once and follow the instructions on Workshop. You need to enable your user to use the features. The permissions are enabled in {{{server\profiles\PermissionsFramework\Players}}}. You will find a file named GUID.json (example: {{{4ijRxxxxxx_wJNxxxxxx_10_KJ7DBvJxxxxx-r2288w=.json}}}. Change the Roles: "everyone" to "admin". The tools are enabled with {{{Y}}} key
+This is for development purposes. Once installed, start the server once and follow the instructions on Workshop. You need to enable your user to use the features. The permissions are enabled in {{{server\profiles\PermissionsFramework\Players}}}. You will find a file named GUID.json (example: {{{4ijRxxxxxx_wJNxxxxxx_10_KJ7DBvJxxxxx-r2288w=.json}}}. Change the Roles: {{{"everyone"}}} to {{{"admin"}}}. The tools are enabled with {{{Y}}} key
 
 **Troubleshooting**
 
