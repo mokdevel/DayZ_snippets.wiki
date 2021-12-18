@@ -1,3 +1,7 @@
-*Troubleshooting*
+**Install**
+Follow the guide [[here|https://write.corbpie.com/installing-and-setting-up-a-dayz-standalone-server-on-windows-server-2016-guide/]] .
+
+**Troubleshooting**
+
 Q: BattlEye initialization failed when trying to start server
 A: Copy beserver_x64.dll from \server\battleye to \server\profiles\BattlEye
