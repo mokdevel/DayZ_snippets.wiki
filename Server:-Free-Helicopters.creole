@@ -1,0 +1,10 @@
+**Install
+
+* Workshop: https://steamcommunity.com/sharedfiles/filedetails/?id=2510772574
+* Server:
+** Enable Free Helicopters mod {{{-mod=@FreeHelicopters}}}. Note that the mod has a space in it's name and I had trouble getting it to work even with {{{-mod="@Free Helicopters"}}}.
+** Download the server side mod from https://github.com/moddayz/Helicopter_pbo_server_mod . Follow the guidance.
+* Client:
+** Enable Free Helicopters mod
+
+**Enable spawning in COT
