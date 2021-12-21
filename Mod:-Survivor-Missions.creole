@@ -3,3 +3,4 @@
 * Workshop: https://steamcommunity.com/sharedfiles/filedetails/?id=1988925918
 * Server: 
 ** Follow the guide: https://github.com/Bitverbieger/SurvivorMissions
+** This is a serverside only mod so clients will not need anything. Server will need {{{"-servermod=@Survivor Missions"}}}.
