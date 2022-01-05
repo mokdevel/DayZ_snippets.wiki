@@ -1,11 +1,11 @@
-**Install**
+== Install
 
 Follow the guide [[here|https://write.corbpie.com/installing-and-setting-up-a-dayz-standalone-server-on-windows-server-2016-guide/]] .
 
-**Recommended Mods**
-* [[Community Online Tools|https://steamcommunity.com/sharedfiles/filedetails/?id=1564026768]]
+== Recommended Mods
+=== [[Community Online Tools|https://steamcommunity.com/sharedfiles/filedetails/?id=1564026768]]
 
-**Troubleshooting**
+== Troubleshooting
 
 Q: BattlEye initialization failed when trying to start server
 
