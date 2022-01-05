@@ -1,4 +1,4 @@
-** Install
+== Install
 
 * Workshop: https://steamcommunity.com/sharedfiles/filedetails/?id=1564026768
 * Server: 
