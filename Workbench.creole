@@ -1,3 +1,15 @@
+==Install
+
+==Troubleshooting
+* There are no DayZ scripts in my script editor
+** While DayZ Tools are open, hit the Workbench button. It will start the Enfusion workbench editor. Initialization may take some time.
+    In the main window select Workbench → Options dialog box.
+    Under the Source data directory set P:\
+
+This will point to your extracted files as the place to look for the data.
+
+==How to run
+
 * Client
 
 {{{start <DayZ_dir>\DayZDiag_x64.exe -mod=P:\@CF;P:\FirstServerModPacked; -filepatching}}}
