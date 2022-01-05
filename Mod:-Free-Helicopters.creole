@@ -1,4 +1,4 @@
-**Install
+== Install
 
 * Workshop: https://steamcommunity.com/sharedfiles/filedetails/?id=2510772574
 * Server:
@@ -9,7 +9,7 @@
 * Client:
 ** Enable Free Helicopters mod
 
-**Enable spawning in COT
+== Enable spawning in COT
 
 Under {{{.\server\profiles\CommunityOnlineTools\Vehicles}}} you can add helicopters to spawn. The filename and content needs to be correct. See [[here|https://steamcommunity.com/workshop/filedetails/discussion/2510772574/3087772148448917907/]] for details. The Filename and VehicleName are the class name and if these are incorrect, COT will not show them. 
 
