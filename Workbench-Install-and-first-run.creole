@@ -4,12 +4,14 @@
 
 == First run
 * Play DayZ Tools
-* Setup your P: drive. A good guide is [[here|https://medium.com/@jkamienski/beginners-guide-to-dayz-mods-development-de3055a10d31]] . In short:
-** Select the directory for files. (DayZ Tools -> Settings). Unselect Default and select 'Path to the Project Drive'.
-** In DayZ Tools, mount P: drive (DayZ Tools -> Tools -> Mount P: -drive)
-** Extract game data (~40GB) in to the P: drive. (DayZ Tools -> Tools -> Extract Game Data)
+=== Setup your P: drive. 
+A good guide is [[here|https://medium.com/@jkamienski/beginners-guide-to-dayz-mods-development-de3055a10d31]] . In short:
 
-* Setup of workbench
-** While DayZ Tools are open, hit the Workbench button. It will start the Enfusion workbench editor. Initialization may take some time.
-** In the main window select Workbench → Options dialog box.
-** Under the Source data directory set P:\ . This will point to your extracted files as the place to look for the data.
+* Select the directory for files. (DayZ Tools -> Settings). Unselect Default and select 'Path to the Project Drive'.
+* In DayZ Tools, mount P: drive (DayZ Tools -> Tools -> Mount P: -drive)
+* Extract game data (~40GB) in to the P: drive. (DayZ Tools -> Tools -> Extract Game Data)
+
+=== Setup of workbench
+* While DayZ Tools are open, hit the Workbench button. It will start the Enfusion workbench editor. Initialization may take some time.
+* In the main window select Workbench → Options dialog box.
+* Under the Source data directory set P:\ . This will point to your extracted files as the place to look for the data.
