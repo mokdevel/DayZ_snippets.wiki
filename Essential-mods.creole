@@ -1,0 +1,75 @@
+= Mod: COT (Community Online Tools)
+== Install
+
+* Workshop: https://steamcommunity.com/sharedfiles/filedetails/?id=1564026768
+* Server: 
+** This is for development purposes. Once installed, start the server once and follow the instructions on Workshop. 
+** You need to enable your user to use the features. The permissions are enabled in {{{server\profiles\PermissionsFramework\Players}}}. You will find a file named GUID.json (example: {{{4ijRxxxxxx_wJNxxxxxx_10_KJ7DBvJxxxxx-r2288w=.json}}}. Change the Roles: {{{"everyone"}}} to {{{"admin"}}}. 
+** The tools are enabled with {{{END}}} key and activated with {{{Y}}} key.
+
+----
+
+= Mod: Map: DeerIsle
+== Install
+
+* Workshop: https://steamcommunity.com/sharedfiles/filedetails/?id=1602372402
+* Server:
+** Download the mpmissions file from https://deerisle-wiki.jimdosite.com/download-und-licence/
+* Client:
+** Enable DeerIsle mod
+
+----
+
+= Mod: Survivor Missions
+== Install
+
+* Workshop: https://steamcommunity.com/sharedfiles/filedetails/?id=1988925918
+* Server: 
+** Follow the guide: https://github.com/Bitverbieger/SurvivorMissions
+** Server will need {{{"-servermod=@Survivor Missions"}}}.
+* Client: 
+** This is a serverside only mod so clients will not need anything. 
+
+----
+
+= Mod: Free Helicopters
+
+== Install
+
+* Workshop: https://steamcommunity.com/sharedfiles/filedetails/?id=2510772574
+* Server:
+** Enable Free Helicopters mod {{{-mod=@FreeHelicopters}}}. Note that the mod has a space in it's name and I had trouble getting it to work even with {{{-mod="@Free Helicopters"}}}.
+** Download the server side mod from https://github.com/moddayz/Helicopter_pbo_server_mod . Follow the guidance. 
+*** Option 1: No startup parameters needed if you use the file from the addons folder: {{{.\server\addons\HelicopterMod_SERVER.pbo}}}.
+*** Option 2: You can add the server side file as a a separate mod. Create the mod in your server directory {{{.\server\@FreeHelicopters_server\addons\HelicopterMod_SERVER.pbo}}}. For the server startup, add {{{-servermod=@FreeHelicopters_server;}}}.
+* Client:
+** Enable Free Helicopters mod
+
+== Enable spawning in COT
+
+Under {{{.\server\profiles\CommunityOnlineTools\Vehicles}}} you can add helicopters to spawn. The filename and content needs to be correct. See [[here|https://steamcommunity.com/workshop/filedetails/discussion/2510772574/3087772148448917907/]] for details. The Filename and VehicleName are the class name and if these are incorrect, COT will not show them. 
+
+The format looks like this:
+* Filename: {{{Helilittle_bird_RF.json}}} .
+{{{
+{
+    "VehicleName": "Helilittle_bird_RF",
+    "DisplayName": "",
+    "Parts": [
+        "RFlittle_bird_Door_1_1",
+        "RFlittle_bird_Door_1_2",
+        "RFlittle_bird_Door_2_1",
+        "RFlittle_bird_Door_2_2",
+        "RFlittle_bird_blade1",
+        "RFlittle_bird_blade2",
+        "RFlittle_bird_blade3",
+        "RFlittle_bird_blade4",
+        "RFlittle_bird_blade5",
+        "RFlittle_bird_bladem1",
+        "RFlittle_bird_bladem3",
+        "CarBattery",
+        "HeadlightH7",
+        "HeadlightH7"
+    ]
+}
+}}}
