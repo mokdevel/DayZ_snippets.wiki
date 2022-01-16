@@ -33,3 +33,39 @@ pts[0] = pos;
 pts[1] = "50 50 50";
 m_Shape = Shape.CreateLines(color, ShapeFlags.NOZBUFFER, pts, 2);
 }}}
+
+=== Multidimensional arrays
+
+{{{
+class TLocationInfo
+{
+	string Name;
+	vector Position;
+	
+	void TLocationInfo(string n, vector p)
+	{
+		Name = n;
+		Position = p;
+	}	
+}
+
+void PrintLocations()
+{	
+	ref array<autoptr TLocationInfo> locs = new array<autoptr TLocationInfo>;
+
+	locs.Insert(TLocationInfo("Just testing - 0", "100 0 100" ));
+	locs.Insert(TLocationInfo("Just testing - 1", "200 0 200" ));
+	
+	Print("locs.Count: " + locs.Count() );
+	Print("locs access example: " + locs[0].Name );
+	
+	for ( int i = 0; i < locs.Count(); ++i ) 
+	{
+		Print ("locs:" + locs[i].Name);
+
+		TLocationInfo li;
+		li = locs.Get(i);
+		Print ("li:" + li.Name);
+	}
+}
+}}}
