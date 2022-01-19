@@ -1,4 +1,4 @@
-Welcome to the DayZ_snippets wiki!
+Welcome to the DayZ_snippets wiki! This is a personal notebook for small things I need, but for certain will forget. 
 
 == Windowed Mode
 
