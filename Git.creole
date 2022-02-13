@@ -11,6 +11,13 @@ git clone -b branch_name --single-branch git://github.com/name/repo.git
 {{{
 git pull
 }}}
+* Sync to a specific branch
+{{{
+git clone git://github.com/yourname/yourrepo.git
+git remote add upstream git://github.com/name/repo.git
+git fetch upstream
+git pull upstream branch_name
+}}}
 == Change user
 * In Windows credential manager, remove the existing user from 'Generic Credentials'
 * Add a generic credential 
