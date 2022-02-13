@@ -7,6 +7,10 @@ git clone git://github.com/name/repo.git
 {{{
 git clone -b branch_name --single-branch git://github.com/name/repo.git
 }}}
+* Update
+{{{
+git pull
+}}}
 == Change user
 * In Windows credential manager, remove the existing user from 'Generic Credentials'
 * Add a generic credential, with git.https://github.com , username and your access token as the password
