@@ -18,6 +18,11 @@ git remote add upstream git://github.com/name/repo.git
 git fetch upstream
 git pull upstream branch_name
 }}}
+* Commit code
+{{{
+git commit -a
+git push
+}}}
 == Change user
 * Create a personal access token. Go to Settings->Developer settings->Personal access tokens->Generate new token
 * In Windows credential manager, remove the existing user from 'Generic Credentials'
