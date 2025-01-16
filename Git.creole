@@ -36,3 +36,7 @@ username and your access token as the password
 git config user.name your_username
 git config user.email your_emailaddress
 }}}
+== Troubleshooting
+* Error {{{fatal: unable to connect to github.com:}}}
+{{{github.com[0: 140.82.121.4]: errno=Unknown error}}}
+** Fix {{{git config --global url.https://github.com/.insteadOf git://github.com/}}}
